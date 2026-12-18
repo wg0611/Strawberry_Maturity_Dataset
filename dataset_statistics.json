@@ -1,0 +1,44 @@
+{
+  "train": {
+    "full_images": 2124,
+    "full_boxes": [
+      2215,
+      3922,
+      1741
+    ],
+    "self_images": 413,
+    "self_boxes": [
+      729,
+      1584,
+      452
+    ]
+  },
+  "val": {
+    "full_images": 461,
+    "full_boxes": [
+      467,
+      810,
+      335
+    ],
+    "self_images": 77,
+    "self_boxes": [
+      134,
+      285,
+      63
+    ]
+  },
+  "test": {
+    "full_images": 457,
+    "full_boxes": [
+      457,
+      811,
+      366
+    ],
+    "self_images": 80,
+    "self_boxes": [
+      130,
+      289,
+      100
+    ]
+  }
+}

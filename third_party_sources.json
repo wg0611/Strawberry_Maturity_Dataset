@@ -1,0 +1,23 @@
+{
+  "status": "Original archive metadata; public image/label files are excluded from this package.",
+  "sources": {
+    "starw.v9i.yolov8.zip": {
+      "members": 5043,
+      "counts": {
+        "images": 2519
+      },
+      "text": {
+        "data.yaml": "train: ../train/images\nval: ../valid/images\ntest: ../test/images\n\nnc: 5\nnames: ['Flower', 'Green', 'Ripe', 'Turning', 'White']\n\nroboflow:\n  workspace: sol-flszl\n  project: starw\n  version: 9\n  license: CC BY 4.0\n  url: https://universe.roboflow.com/sol-flszl/starw/dataset/9"
+      }
+    },
+    "stroberi-3.v3i.yolov8.zip": {
+      "members": 2537,
+      "counts": {
+        "images": 1266
+      },
+      "text": {
+        "data.yaml": "train: ../train/images\nval: ../valid/images\ntest: ../test/images\n\nnc: 6\nnames: ['early-turning', 'green', 'late-turning', 'red', 'turning', 'white']\n\nroboflow:\n  workspace: 3567-dahr0\n  project: stroberi-3\n  version: 3\n  license: CC BY 4.0\n  url: https://universe.roboflow.com/3567-dahr0/stroberi-3/dataset/3"
+      }
+    }
+  }
+}
